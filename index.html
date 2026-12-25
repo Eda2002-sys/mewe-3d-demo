@@ -90,13 +90,13 @@ header{align-items:center}
 .shopp p{max-width:100%}
 .shopp h2{font-size:clamp(28px,3vw,42px)}
 @media (max-width:700px){.shopp{max-width:none}}
-#minicart{position:fixed;z-index:6;top:78px;right:clamp(16px,2.6vw,40px);width:300px;padding:16px 18px 18px;background:rgba(38,6,10,.86);backdrop-filter:blur(14px);border:1px solid rgba(224,192,142,.35);color:#f6ebdc;opacity:0;transform:translateY(-8px);pointer-events:none;transition:opacity .35s,transform .35s}
+#minicart{position:fixed;z-index:6;top:78px;right:clamp(16px,2.6vw,40px);width:300px;padding:16px 18px 18px;background:linear-gradient(160deg,rgba(150,38,48,.34),rgba(96,16,24,.42));backdrop-filter:blur(18px) saturate(1.2);-webkit-backdrop-filter:blur(18px) saturate(1.2);border:1px solid rgba(224,192,142,.42);box-shadow:inset 0 1px 0 rgba(255,230,200,.12),0 24px 60px rgba(20,0,4,.35);color:#f6ebdc;opacity:0;transform:translateY(-8px);pointer-events:none;transition:opacity .35s,transform .35s}
 #minicart.on{opacity:1;transform:none;pointer-events:auto}
 #minicart .mh{font-family:Corm,Georgia,serif;font-style:italic;font-size:22px;display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
 #minicart .mh em{font-style:normal;font-family:DMS,sans-serif;font-size:11px;background:var(--gold);color:#4a1216;border-radius:10px;min-width:22px;height:22px;display:inline-flex;align-items:center;justify-content:center}
 #minilist{list-style:none;display:grid;gap:8px;max-height:46vh;overflow:auto}
 #minilist li{display:grid;grid-template-columns:44px 1fr auto;gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid rgba(246,235,220,.12)}
-#minilist img{width:44px;height:44px;object-fit:contain;background:rgba(246,235,220,.06)}
+#minilist img{width:44px;height:44px;object-fit:contain;background:rgba(255,236,214,.1);border-radius:2px}
 #minilist .nm{font-size:12.5px;line-height:1.3}
 #minilist .q{display:flex;align-items:center;gap:8px}
 #minilist .q button{width:24px;height:24px;border:1px solid rgba(224,192,142,.5);background:none;color:#f6ebdc;cursor:pointer;font-size:14px;line-height:1}
